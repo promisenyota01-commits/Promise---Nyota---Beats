@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Promise Nyota Beats</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #090909;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #3b3015;
+}
+
+.logo {
+  color: #d4af37;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #15120a, #080808);
+}
+
+.hero h1 {
+  font-size: 42px;
+  color: #d4af37;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  color: #ccc;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 14px 28px;
+  background: #d4af37;
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+section {
+  padding: 65px 8%;
+}
+
+h2 {
+  color: #d4af37;
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.beats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.beat {
+  background: #171717;
+  border: 1px solid #4a3b17;
+  border-radius: 10px;
+  padding: 25px;
+  text-align: center;
+}
+
+.beat h3 {
+  color: #d4af37;
+  margin-bottom: 12px;
+}
+
+.beat p {
+  color: #bbb;
+  line-height: 1.6;
+}
+
+.tag {
+  color: #d4af37;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+.about {
+  background: #121212;
+  text-align: center;
+  line-height: 1.8;
+  color: #ccc;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  border-top: 1px solid #4a3b17;
+  color: #999;
+  font-size: 13px;
+}
+
+@media(max-width:600px) {
+  header {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  nav a {
+    margin: 0 7px;
+  }
+
+  .hero h1 {
+    font-size: 31px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">PROMISE NYOTA BEATS</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#beats">Beats</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>FIND YOUR SOUND</h1>
+  <p>
+    Welcome to Promise Nyota Beats.<br>
+    Discover sounds. Create great music.
+  </p>
+  <a href="#beats" class="btn">EXPLORE BEATS</a>
+</div>
+
+<section id="beats">
+  <h2>OUR BEATS STORE</h2>
+
+  <div class="beats">
+
+    <div class="beat">
+      <h3>Beat 01</h3>
+      <p>Jina la beat litaongezwa hapa.</p>
+      <div class="tag">PREVIEW COMING SOON</div>
+    </div>
+
+    <div class="beat">
+      <h3>Beat 02</h3>
+      <p>Jina la beat litaongezwa hapa.</p>
+      <div class="tag">PREVIEW COMING SOON</div>
+    </div>
+
+    <div class="beat">
+      <h3>Beat 03</h3>
+      <p>Jina la beat litaongezwa hapa.</p>
+      <div class="tag">PREVIEW COMING SOON</div>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>ABOUT US</h2>
+  <p>
+    Promise Nyota Beats is a music production brand.
+    Our mission is to provide quality sounds for artists
+    and music creators.
+  </p>
+</section>
+
+<footer>
+  © 2026 Promise Nyota Beats. All Rights Reserved.
+</footer>
+
+</body>
+</html>
