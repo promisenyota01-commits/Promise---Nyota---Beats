@@ -1,89 +1,221 @@
-
-<!DOCTYPE html>
-<html lang="sw">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PROMISE NYOTA BEATS</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#080808;color:white;font-family:Arial,sans-serif}
-header{text-align:center;padding:25px;color:#d4af37}
-h1{margin:0}
-main{max-width:600px;margin:auto;padding:20px}
-.beat{background:#171717;padding:20px;border:1px solid #80651d;border-radius:12px;text-align:center}
-h2{color:#d4af37}
-audio{width:100%;margin:15px 0}
-button{background:#d4af37;color:#111;border:0;padding:13px 20px;border-radius:7px;font-weight:bold;width:100%;margin-top:12px}
-select{width:100%;padding:13px;margin-top:10px}
-#payment{display:none;background:#171717;padding:20px;margin-top:20px;border-radius:12px;border:1px solid #d4af37}
-.number{font-size:25px;color:#d4af37;font-weight:bold}
-</style>
-</head>
-<body>
-<header>
-<h1>PROMISE NYOTA BEATS</h1>
-<p>Quality Beats • Promise Nyota</p>
-</header>
-
-<main>
-<div class="beat">
-<h2>HISIA ZA NYOTA</h2>
-<p>Producer: Promise Nyota</p>
-
-<!-- Weka link ya preview ya beat yako hapa -->
-<audio controls>
-<source <section id="beats">
-  <h2>OUR BEATS STORE</h2>
-
-  <div class="beat">
-    <h3>HISIA ZA NYOTA</h3>
-
-    <audio controls preload="auto">
-      <source src="https://promisenyota01-commits.github.io/Promise---Nyota---Beats/Baibuda%20Flavour%20%20Beat%20busns.mp3" type="audio/mpeg">
-      Your browser does not support audio.
-    </audio>
-  </div>
-</section>
-</audio>
-
-<select id="licence">
-<option value="30000">Basic Licence - TSh 30,000</option>
-<option value="70000">Premium Licence - TSh 70,000</option>
-<option value="200000">Exclusive Licence - TSh 200,000</option>
-</select>
-
-<button onclick="showPayment()">BUY NOW</button>
+<!DOCTYPE html>  <html lang="sw">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>Promise Nyota Beats</title>  <style>  
+* {  
+  margin: 0;  
+  padding: 0;  
+  box-sizing: border-box;  
+}  
+  
+body {  
+  background: #090909;  
+  color: white;  
+  font-family: Arial, sans-serif;  
+}  
+  
+header {  
+  padding: 22px 8%;  
+  display: flex;  
+  justify-content: space-between;  
+  align-items: center;  
+  border-bottom: 1px solid #3b3015;  
+}  
+  
+.logo {  
+  color: #d4af37;  
+  font-size: 21px;  
+  font-weight: bold;  
+}  
+  
+nav a {  
+  color: white;  
+  text-decoration: none;  
+  margin-left: 18px;  
+  font-size: 14px;  
+}  
+  
+.hero {  
+  text-align: center;  
+  padding: 100px 20px;  
+  background: linear-gradient(135deg, #15120a, #080808);  
+}  
+  
+.hero h1 {  
+  font-size: 42px;  
+  color: #d4af37;  
+  margin-bottom: 18px;  
+}  
+  
+.hero p {  
+  color: #ccc;  
+  font-size: 16px;  
+  line-height: 1.7;  
+}  
+  
+.btn {  
+  display: inline-block;  
+  margin-top: 28px;  
+  padding: 14px 28px;  
+  background: #d4af37;  
+  color: black;  
+  text-decoration: none;  
+  font-weight: bold;  
+  border-radius: 5px;  
+}  
+  
+section {  
+  padding: 65px 8%;  
+}  
+  
+h2 {  
+  color: #d4af37;  
+  text-align: center;  
+  margin-bottom: 35px;  
+}  
+  
+.beats {  
+  display: grid;  
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));  
+  gap: 22px;  
+}  
+  
+.beat {  
+  background: #171717;  
+  border: 1px solid #4a3b17;  
+  border-radius: 10px;  
+  padding: 25px;  
+  text-align: center;  
+}  
+  
+.beat h3 {  
+  color: #d4af37;  
+  margin-bottom: 12px;  
+}  
+  
+.beat p {  
+  color: #bbb;  
+  line-height: 1.6;  
+}  
+  
+.tag {  
+  color: #d4af37;  
+  font-size: 12px;  
+  margin-top: 15px;  
+}  
+  
+.about {  
+  background: #121212;  
+  text-align: center;  
+  line-height: 1.8;  
+  color: #ccc;  
+}  
+  
+footer {  
+  text-align: center;  
+  padding: 25px;  
+  border-top: 1px solid #4a3b17;  
+  color: #999;  
+  font-size: 13px;  
+}  
+  
+@media(max-width:600px) {  
+  header {  
+    flex-direction: column;  
+    gap: 18px;  
+  }  
+  
+  nav a {  
+    margin: 0 7px;  
+  }  
+  
+  .hero h1 {  
+    font-size: 31px;  
+  }  
+}  
+</style>  </head>  <body>  <header>  
+  <div class="logo">PROMISE NYOTA BEATS</div>  
+  <nav>  
+    <a href="#home">Home</a>  
+    <a href="#beats">Beats</a>  
+    <a href="#about">About</a>  
+  </nav>  
+</header>  <div class="hero" id="home">  
+  <h1>FIND YOUR SOUND</h1>  
+  <p>  
+    Welcome to Promise Nyota Beats.<br>  
+    Discover sounds. Create great music.  
+  </p>  
+  <a href="#beats" class="btn">EXPLORE BEATS</a>  
+</div>  <section id="beats">  
+  <h2>OUR BEATS STORE</h2>    <div class="beat">  
+    <h3>HISIA ZA NYOTA</h3>  
+    <img src="file_000000004d40920882cdbced9716bd93.png" alt="Hisia za Nyota Cover" width="300">  
+<p>Bongo Flava Instrumental</p>  <p>100 BPM | Emotional Melodies | Catchy Rhythm</p>  <p>Smooth Bongo Flava instrumental with emotional melodies and a catchy rhythm.</p>  
+    <audio controls preload="auto">  
+      <source src="https://promisenyota01-commits.github.io/Promise---Nyota---Beats/Baibuda%20Flavour%20%20Beat%20busns.mp3" type="audio/mpeg">  
+      Your browser does not support audio.  
+    </audio>  
+  </div>  
+</section>  
+    </audio>    </div>  
+</section>  
+<section id="licenses">  
+  <h2>CHOOSE YOUR LICENCE</h2>    <div class="beats">  <div class="beat">  
+  <h3>Basic Licence</h3>  
+  <p>Standard beat usage rights.</p>  
+  <h2>TSh 30,000</h2>  
 </div>
 
-<div id="payment">
-<h2>FANYA MALIPO</h2>
-<p>Umechagua: <span id="chosen"></span></p>
-<p>Jumla: <span id="price"></span> TSh</p>
-<p>Lipa kwa Airtel Money kupitia namba:</p>
-<p class="number">0699802202</p>
-<p>Baada ya kulipa, tuma uthibitisho WhatsApp.</p>
-<button onclick="sendWhatsApp()">TUMA UTHIBITISHO WHATSAPP</button>
+<a href="https://wa.me/255622713058?text=Habari%20Promise%20Nyota%20Beats%2C%20nataka%20Basic%20Licence%20ya%20TSh%2030%2C000" target="_blank">  
+  <button>BUY NOW</button>  
+</a>  
+    <div class="beat">  
+      <h3>Premium Licence</h3>  
+      <p>Extended beat usage rights.</p>  
+      <h2>TSh 70,000</h2>  
+    </div>  
+<a href="https://wa.me/255622713058?text=Habari%20Promise%20Nyota%20Beats%2C%20nataka%20Premium%20Licence%20ya%20TSh%2070%2C000" target="_blank">  
+  <button>BUY NOW</button>  
+</a>  
+    <div class="beat">  
+      <h3>Exclusive Licence</h3>  
+      <p>Exclusive rights under written agreement.</p>  
+      <h2>TSh 200,000</h2>  
+    </div>  
+<a href="https://wa.me/255622713058?text=Habari%20Promise%20Nyota%20Beats%2C%20nataka%20Exclusive%20Licence%20ya%20TSh%20200%2C000" target="_blank">  
+  <button>BUY NOW</button>  
+</a>  
+  </div>  
+</section>  
+  <div class="beats">  <div class="beat">  
+  <h3>Beat 01</h3>  
+  <p>Jina la beat litaongezwa hapa.</p>  
+  <div class="tag">PREVIEW COMING SOON</div>  
+</div>  
+
+<div class="beat">  
+  <h3>Beat 02</h3>  
+  <p>Jina la beat litaongezwa hapa.</p>  
+  <div class="tag">PREVIEW COMING SOON</div>  
+</div>  
+
+<div class="beat">  
+  <h3>Beat 03</h3>  
+  <p>Jina la beat litaongezwa hapa.</p>  
+  <div class="tag">PREVIEW COMING SOON</div>  
 </div>
-</main>
 
-<script>
-let selectedPrice = 0;
-
-function sendWhatsApp(){
-const msg="Habari Promise Nyota, nimelipia beat HISIA ZA NYOTA. Licence: "+document.getElementById("chosen").textContent+". Bei: TSh "+selectedPrice.toLocaleString()+". Huu hapa uthibitisho wa malipo.";
-window.location.href="https://api.whatsapp.com/send?phone=255622713058&text="+encodeURIComponent(msg);
-}
-const s=document.getElementById("licence");
-selectedPrice=Number(s.value);
-document.getElementById("chosen").textContent=s.options[s.selectedIndex].text;
-document.getElementById("price").textContent=selectedPrice.toLocaleString();
-document.getElementById("payment").style.display="block";
-document.getElementById("payment").scrollIntoView({behavior:"smooth"});
-}
-
-function sendWhatsApp(){
-co
-</script>
-</body>
+  </div>  
+</section>  <section class="about" id="about">  
+  <h2>ABOUT US</h2>  
+  <p>  
+    Promise Nyota Beats is a music production brand.  
+    Our mission is to provide quality sounds for artists  
+    and music creators.  
+  </p>  
+</section>  <footer>  
+  © 2026 Promise Nyota Beats. All Rights Reserved.  
+</footer>  </body>  
 </html>
