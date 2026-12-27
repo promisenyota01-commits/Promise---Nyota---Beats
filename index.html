@@ -59,7 +59,10 @@ select{width:100%;padding:13px;margin-top:10px}
 <script>
 let selectedPrice = 0;
 
-function showPayment(){
+function sendWhatsApp(){
+const msg="Habari Promise Nyota, nimelipia beat HISIA ZA NYOTA. Licence: "+document.getElementById("chosen").textContent+". Bei: TSh "+selectedPrice.toLocaleString()+". Huu hapa uthibitisho wa malipo.";
+window.location.href="https://api.whatsapp.com/send?phone=255622713058&text="+encodeURIComponent(msg);
+}
 const s=document.getElementById("licence");
 selectedPrice=Number(s.value);
 document.getElementById("chosen").textContent=s.options[s.selectedIndex].text;
@@ -69,9 +72,7 @@ document.getElementById("payment").scrollIntoView({behavior:"smooth"});
 }
 
 function sendWhatsApp(){
-const msg="Habari Promise Nyota. Nimeagiza beat HISIA ZA NYOTA. Licence: "+document.getElementById("chosen").textContent+". Bei: TSh "+selectedPrice.toLocaleString()+". Naomba kuthibitisha malipo yangu.";
-window.open("https://wa.me/255622713058?text="+encodeURIComponent(msg),"_blank");
-}
+co
 </script>
 </body>
 </html>
